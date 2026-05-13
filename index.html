@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Score for Tribal Girls — A Football Initiative in Birbhum, West Bengal</title>
+<meta name="description" content="A football-led gender justice initiative for 25 Santal and Kora girls across four villages in Rajnagar block, Birbhum. Run by Mallarpur Uthnau.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --cream: #F4EBDB;
+  --cream-deep: #EADFC8;
+  --ink: #1A1410;
+  --ink-soft: #3D332A;
+  --terracotta: #B8431E;
+  --terracotta-deep: #8E3215;
+  --sal: #2F4A2D;
+  --sal-deep: #1F3520;
+  --gold: #B8884B;
+  --line: rgba(26, 20, 16, 0.15);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Instrument Sans', sans-serif;
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--ink);
+  background: var(--cream);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.serif { font-family: 'Fraunces', serif; }
+.serif-italic { font-family: 'Instrument Serif', serif; font-style: italic; }
+
+.wrap {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+/* ─────────── TOP BAR ─────────── */
+.topbar {
+  border-bottom: 1px solid var(--line);
+  padding: 18px 0;
+  font-size: 13px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.topbar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+.topbar-org { font-weight: 600; }
+.topbar-meta { color: var(--ink-soft); display: flex; gap: 24px; }
+@media (max-width: 720px) {
+  .topbar-meta { display: none; }
+}
+
+/* ─────────── HERO ─────────── */
+.hero {
+  padding: 72px 0 96px;
+  position: relative;
+}
+.hero-eyebrow {
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+  font-weight: 600;
+  margin-bottom: 28px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.hero-eyebrow::before {
+  content: "";
+  width: 32px;
+  height: 1px;
+  background: var(--terracotta);
+}
+.hero h1 {
+  font-family: 'Fraunces', serif;
+  font-weight: 380;
+  font-size: clamp(48px, 8vw, 108px);
+  line-height: 0.96;
+  letter-spacing: -0.025em;
+  margin-bottom: 36px;
+  font-variation-settings: "opsz" 144, "SOFT" 50;
+}
+.hero h1 em {
+  font-family: 'Instrument Serif', serif;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--terracotta);
+  letter-spacing: -0.01em;
+}
+.hero-lede {
+  font-size: clamp(18px, 1.6vw, 22px);
+  line-height: 1.45;
+  max-width: 620px;
+  color: var(--ink-soft);
+  margin-bottom: 56px;
+}
+.hero-cta {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 28px;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  border-radius: 999px;
+  transition: transform 0.2s ease, background 0.2s ease;
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}
+.btn-primary {
+  background: var(--ink);
+  color: var(--cream);
+}
+.btn-primary:hover { background: var(--terracotta); transform: translateY(-1px); }
+.btn-secondary {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+.btn-secondary:hover { background: var(--cream-deep); }
+.btn svg { width: 16px; height: 16px; }
+
+/* Stat strip */
+.stats {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: var(--cream-deep);
+}
+.stat {
+  padding: 36px 28px;
+  border-right: 1px solid var(--line);
+  position: relative;
+}
+.stat:last-child { border-right: none; }
+.stat-num {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(40px, 4.5vw, 64px);
+  font-weight: 360;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  font-variation-settings: "opsz" 144;
+}
+.stat-num sup {
+  font-size: 0.5em;
+  color: var(--terracotta);
+  vertical-align: super;
+  font-weight: 500;
+}
+.stat-label {
+  margin-top: 12px;
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+@media (max-width: 720px) {
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  .stat:nth-child(2) { border-right: none; }
+  .stat:nth-child(1), .stat:nth-child(2) { border-bottom: 1px solid var(--line); }
+}
+
+/* ─────────── SECTION COMMON ─────────── */
+section { padding: 96px 0; }
+.section-eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+  font-weight: 600;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.section-eyebrow::before {
+  content: "";
+  width: 24px;
+  height: 1px;
+  background: var(--terracotta);
+}
+h2 {
+  font-family: 'Fraunces', serif;
+  font-weight: 360;
+  font-size: clamp(32px, 4.5vw, 56px);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin-bottom: 24px;
+  font-variation-settings: "opsz" 144;
+}
+h2 em {
+  font-family: 'Instrument Serif', serif;
+  color: var(--terracotta);
+  font-weight: 400;
+}
+
+/* ─────────── WHY (Editorial 2-column) ─────────── */
+.why { background: var(--cream); }
+.why-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 80px;
+  align-items: start;
+}
+.why-grid h2 { position: sticky; top: 32px; }
+.why-body p {
+  font-size: 18px;
+  line-height: 1.65;
+  margin-bottom: 24px;
+  color: var(--ink-soft);
+}
+.why-body p:first-child {
+  font-family: 'Fraunces', serif;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 1.45;
+  color: var(--ink);
+  margin-bottom: 32px;
+}
+.why-body p:first-child::first-letter {
+  font-family: 'Instrument Serif', serif;
+  font-style: italic;
+  font-size: 3.6em;
+  float: left;
+  line-height: 0.85;
+  margin: 6px 12px 0 -2px;
+  color: var(--terracotta);
+}
+.pull-quote {
+  border-left: 2px solid var(--terracotta);
+  padding: 8px 0 8px 24px;
+  margin: 40px 0;
+  font-family: 'Instrument Serif', serif;
+  font-style: italic;
+  font-size: 24px;
+  line-height: 1.4;
+  color: var(--ink);
+}
+@media (max-width: 900px) {
+  .why-grid { grid-template-columns: 1fr; gap: 32px; }
+  .why-grid h2 { position: static; }
+}
+
+/* ─────────── PROGRAM (Dark, geometric) ─────────── */
+.program {
+  background: var(--sal-deep);
+  color: var(--cream);
+  position: relative;
+  overflow: hidden;
+}
+.program::before {
+  content: "";
+  position: absolute;
+  top: -100px; right: -100px;
+  width: 400px; height: 400px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(184,67,30,0.15), transparent 70%);
+}
+.program .section-eyebrow { color: var(--gold); }
+.program .section-eyebrow::before { background: var(--gold); }
+.program h2 { color: var(--cream); }
+.program h2 em { color: var(--gold); }
+.program-intro {
+  font-size: 19px;
+  max-width: 680px;
+  color: rgba(244, 235, 219, 0.75);
+  margin-bottom: 64px;
+  line-height: 1.55;
+}
+.pillars {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1px;
+  background: rgba(244, 235, 219, 0.15);
+  border: 1px solid rgba(244, 235, 219, 0.15);
+}
+.pillar {
+  background: var(--sal-deep);
+  padding: 36px 28px;
+  position: relative;
+}
+.pillar-num {
+  font-family: 'Instrument Serif', serif;
+  font-style: italic;
+  color: var(--gold);
+  font-size: 22px;
+  margin-bottom: 16px;
+  display: block;
+}
+.pillar h3 {
+  font-family: 'Fraunces', serif;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 1.2;
+  margin-bottom: 14px;
+  color: var(--cream);
+}
+.pillar p {
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: rgba(244, 235, 219, 0.7);
+}
+
+/* ─────────── OUTCOMES (Timeline) ─────────── */
+.outcomes { background: var(--cream-deep); }
+.outcomes-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  margin-top: 56px;
+}
+.outcome-col h3 {
+  font-family: 'Fraunces', serif;
+  font-weight: 400;
+  font-size: 28px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+}
+.outcome-col h3 span {
+  font-family: 'Instrument Serif', serif;
+  font-style: italic;
+  font-size: 18px;
+  color: var(--terracotta);
+}
+.outcome-col > p:first-of-type {
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin-bottom: 28px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+.outcome-col ul { list-style: none; }
+.outcome-col li {
+  padding: 14px 0 14px 28px;
+  position: relative;
+  font-size: 16px;
+  line-height: 1.55;
+  border-bottom: 1px solid rgba(26, 20, 16, 0.08);
+  color: var(--ink-soft);
+}
+.outcome-col li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: var(--terracotta);
+  font-family: 'Instrument Serif', serif;
+}
+.outcome-col li:last-child { border-bottom: none; }
+@media (max-width: 760px) {
+  .outcomes-grid { grid-template-columns: 1fr; gap: 40px; }
+}
+
+/* ─────────── BUDGET ─────────── */
+.budget { background: var(--cream); }
+.budget-header {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 64px;
+  align-items: end;
+  margin-bottom: 56px;
+}
+.budget-totals {
+  background: var(--ink);
+  color: var(--cream);
+  padding: 36px;
+  border-radius: 4px;
+}
+.budget-totals .label {
+  font-size: 12px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+.budget-totals .amount {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(32px, 4vw, 44px);
+  font-weight: 380;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+.budget-totals .amount-words {
+  font-family: 'Instrument Serif', serif;
+  font-style: italic;
+  font-size: 15px;
+  color: rgba(244, 235, 219, 0.7);
+  margin-bottom: 24px;
+}
+.budget-totals .essentials {
+  border-top: 1px solid rgba(244, 235, 219, 0.2);
+  padding-top: 20px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: rgba(244, 235, 219, 0.85);
+}
+.budget-totals .essentials strong {
+  color: var(--gold);
+  font-weight: 500;
+}
+
+.budget-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+.budget-table thead th {
+  text-align: left;
+  padding: 14px 0;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  border-bottom: 1.5px solid var(--ink);
+  font-weight: 600;
+}
+.budget-table thead th:last-child { text-align: right; }
+.budget-table tbody td {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink-soft);
+  vertical-align: top;
+}
+.budget-table tbody td:last-child {
+  text-align: right;
+  font-family: 'Fraunces', serif;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+  font-weight: 500;
+  white-space: nowrap;
+}
+.budget-table .cat {
+  font-family: 'Fraunces', serif;
+  font-size: 17px;
+  color: var(--ink);
+  font-weight: 500;
+}
+.budget-table .desc {
+  font-size: 14px;
+  color: var(--ink-soft);
+  margin-top: 4px;
+}
+@media (max-width: 760px) {
+  .budget-header { grid-template-columns: 1fr; gap: 32px; }
+}
+
+/* ─────────── DONATE (The point of the page) ─────────── */
+.donate {
+  background: linear-gradient(180deg, var(--terracotta) 0%, var(--terracotta-deep) 100%);
+  color: var(--cream);
+  position: relative;
+}
+.donate::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 1px;
+  background: rgba(244, 235, 219, 0.2);
+}
+.donate .section-eyebrow { color: var(--gold); }
+.donate .section-eyebrow::before { background: var(--gold); }
+.donate h2 { color: var(--cream); max-width: 800px; }
+.donate h2 em { color: var(--gold); }
+.donate-intro {
+  font-size: 19px;
+  max-width: 640px;
+  color: rgba(244, 235, 219, 0.8);
+  margin-bottom: 56px;
+  line-height: 1.55;
+}
+
+.bank-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 48px;
+}
+.bank-card {
+  background: rgba(244, 235, 219, 0.07);
+  border: 1px solid rgba(244, 235, 219, 0.18);
+  backdrop-filter: blur(8px);
+  border-radius: 4px;
+  padding: 32px;
+}
+.bank-tag {
+  font-size: 12px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.bank-card h3 {
+  font-family: 'Fraunces', serif;
+  font-weight: 400;
+  font-size: 24px;
+  margin-bottom: 24px;
+  color: var(--cream);
+}
+.bank-row {
+  display: grid;
+  grid-template-columns: 110px 1fr auto;
+  gap: 16px;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(244, 235, 219, 0.12);
+  font-size: 14.5px;
+}
+.bank-row:last-child { border-bottom: none; }
+.bank-key {
+  color: rgba(244, 235, 219, 0.6);
+  font-size: 12px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.bank-val {
+  font-family: 'Fraunces', serif;
+  font-variant-numeric: tabular-nums;
+  color: var(--cream);
+  font-weight: 500;
+  word-break: break-all;
+}
+.copy-btn {
+  background: transparent;
+  border: 1px solid rgba(244, 235, 219, 0.25);
+  color: var(--cream);
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.2s ease;
+}
+.copy-btn:hover { background: rgba(244, 235, 219, 0.15); }
+.copy-btn.copied {
+  background: var(--gold);
+  color: var(--ink);
+  border-color: var(--gold);
+}
+
+.donate-footer {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 48px;
+  align-items: start;
+  border-top: 1px solid rgba(244, 235, 219, 0.2);
+  padding-top: 40px;
+}
+.donate-contact h4 {
+  font-family: 'Fraunces', serif;
+  font-weight: 400;
+  font-size: 22px;
+  margin-bottom: 16px;
+  color: var(--cream);
+}
+.donate-contact p {
+  color: rgba(244, 235, 219, 0.85);
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+.donate-contact a { color: var(--gold); text-decoration: none; border-bottom: 1px solid rgba(184,136,75,0.4); }
+.donate-contact a:hover { border-bottom-color: var(--gold); }
+.donate-cta {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.donate .btn-primary {
+  background: var(--cream);
+  color: var(--terracotta-deep);
+  justify-content: center;
+}
+.donate .btn-primary:hover { background: var(--gold); color: var(--ink); }
+.donate .btn-secondary {
+  border-color: rgba(244, 235, 219, 0.3);
+  color: var(--cream);
+  justify-content: center;
+}
+.donate .btn-secondary:hover { background: rgba(244, 235, 219, 0.1); }
+.acknowledgement {
+  margin-top: 32px;
+  font-family: 'Instrument Serif', serif;
+  font-style: italic;
+  font-size: 16px;
+  color: rgba(244, 235, 219, 0.7);
+  max-width: 540px;
+}
+
+@media (max-width: 760px) {
+  .bank-grid { grid-template-columns: 1fr; }
+  .donate-footer { grid-template-columns: 1fr; gap: 32px; }
+  .bank-row { grid-template-columns: 1fr auto; }
+  .bank-row .bank-key { grid-column: 1 / -1; margin-bottom: -8px; }
+}
+
+/* ─────────── FOOTER ─────────── */
+footer {
+  background: var(--ink);
+  color: var(--cream);
+  padding: 64px 0 32px;
+}
+.footer-top {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 48px;
+  margin-bottom: 48px;
+}
+.footer-org h3 {
+  font-family: 'Fraunces', serif;
+  font-weight: 380;
+  font-size: 28px;
+  margin-bottom: 12px;
+  letter-spacing: -0.01em;
+}
+.footer-org p {
+  color: rgba(244, 235, 219, 0.6);
+  font-size: 14.5px;
+  line-height: 1.55;
+  max-width: 420px;
+}
+.footer-col h4 {
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+.footer-col p, .footer-col a {
+  color: rgba(244, 235, 219, 0.75);
+  font-size: 14px;
+  line-height: 1.7;
+  text-decoration: none;
+  display: block;
+}
+.footer-col a:hover { color: var(--gold); }
+.footer-bottom {
+  border-top: 1px solid rgba(244, 235, 219, 0.15);
+  padding-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: rgba(244, 235, 219, 0.5);
+  letter-spacing: 0.04em;
+}
+@media (max-width: 760px) {
+  .footer-top { grid-template-columns: 1fr; gap: 32px; }
+  .footer-bottom { flex-direction: column; gap: 8px; }
+}
+
+/* Subtle reveal */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.hero-eyebrow, .hero h1, .hero-lede, .hero-cta { animation: fadeUp 0.8s ease backwards; }
+.hero-eyebrow { animation-delay: 0.1s; }
+.hero h1 { animation-delay: 0.2s; }
+.hero-lede { animation-delay: 0.4s; }
+.hero-cta { animation-delay: 0.55s; }
+
+/* Decorative ball icon */
+.ball-deco {
+  position: absolute;
+  right: -80px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 280px;
+  height: 280px;
+  opacity: 0.06;
+  pointer-events: none;
+}
+@media (max-width: 1100px) {
+  .ball-deco { display: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- ─────────── TOP BAR ─────────── -->
+<div class="topbar">
+  <div class="wrap topbar-inner">
+    <div class="topbar-org">Mallarpur Uthnau · Est. 1995</div>
+    <div class="topbar-meta">
+      <span>Birbhum, West Bengal</span>
+      <span>Rajnagar Block</span>
+    </div>
+  </div>
+</div>
+
+<!-- ─────────── HERO ─────────── -->
+<header class="hero">
+  <div class="wrap" style="position: relative;">
+    <svg class="ball-deco" viewBox="0 0 100 100" fill="none">
+      <circle cx="50" cy="50" r="48" stroke="currentColor" stroke-width="0.5"/>
+      <path d="M50 4 L50 96 M4 50 L96 50 M14 14 L86 86 M86 14 L14 86" stroke="currentColor" stroke-width="0.3"/>
+      <polygon points="50,30 65,42 60,60 40,60 35,42" stroke="currentColor" stroke-width="0.5" fill="none"/>
+    </svg>
+
+    <div class="hero-eyebrow">A football initiative · 2026</div>
+    <h1 class="serif">
+      Score for tribal girls.<br>
+      <em>Gender justice</em><br>
+      in their communities.
+    </h1>
+    <p class="hero-lede">
+      Twenty-five Santal and Kora girls. Four villages on the West Bengal–Jharkhand border. One ball, and a year of structured training that doubles as something quieter and more important — the slow rewriting of who gets to take up space in public.
+    </p>
+    <div class="hero-cta">
+      <a href="#donate" class="btn btn-primary">
+        Contribute to the program
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+      <a href="#program" class="btn btn-secondary">Read the program</a>
+    </div>
+  </div>
+</header>
+
+<!-- ─────────── STATS ─────────── -->
+<div class="stats">
+  <div class="stat">
+    <div class="stat-num">25</div>
+    <div class="stat-label">Tribal girls, ages 10–18</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">4</div>
+    <div class="stat-label">Villages, Rajnagar block</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">12</div>
+    <div class="stat-label">Months of training</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">30<sup>+</sup></div>
+    <div class="stat-label">Years Uthnau on the ground</div>
+  </div>
+</div>
+
+<!-- ─────────── WHY ─────────── -->
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="why-grid">
+      <div>
+        <div class="section-eyebrow">The context</div>
+        <h2 class="serif">Why <em>football</em>, why now.</h2>
+      </div>
+      <div class="why-body">
+        <p>Santali society has historically given women more mobility than many mainstream Indian communities — they work the fields, they go to market, they have a voice at home. And yet the ceiling holds firm in the places that matter: village governance, religious ritual, formal education, and protection from witchcraft accusations and early marriage.</p>
+
+        <p>This program does not pretend a sport solves any of that. What it does is create a recurring, visible, public space — a field, four times a week — where girls run, decide, lead, fall, and get back up in front of their own community. Over a year, the field changes the conversation about what these girls can do. Over five, the girls themselves become the people having that conversation.</p>
+
+        <div class="pull-quote">
+          The villages of Natungram, Bale-boni, Karanjo-boni, and Machaan-toli sit in a single-crop forest economy where literacy among children aged 6–25 is 88%. The infrastructure for change is already there. We are adding a structured place for girls to use it.
+        </div>
+
+        <p>Uthnau has worked with Santal and Kora communities here for thirty years. Reclaiming tribal self-rule and amplifying community voice has always been the work. This initiative is gender justice through the same lens — built from the ground up, with families and elders, not over their heads.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── PROGRAM ─────────── -->
+<section class="program" id="program">
+  <div class="wrap">
+    <div class="section-eyebrow">The program</div>
+    <h2 class="serif">Five pillars, four villages,<br><em>one structured year.</em></h2>
+    <p class="program-intro">
+      Sessions run four to five times a week, rotating across the four villages. The training integrates physical conditioning and football technique with the less visible work of psychosocial development — confidence, hygiene, leadership, handling losing well.
+    </p>
+
+    <div class="pillars">
+      <div class="pillar">
+        <span class="pillar-num">i.</span>
+        <h3>Foundational Physical Training</h3>
+        <p>Warm-ups, cool-downs, dynamic drills. Endurance and strength built gradually for girls who carry firewood and walk to fields, but have never trained for a sport.</p>
+      </div>
+      <div class="pillar">
+        <span class="pillar-num">ii.</span>
+        <h3>Core Football Skills</h3>
+        <p>Ball familiarity, both feet. Passing, receiving, first touch, control. Dribbling, shooting, positional understanding. Defending — marking, tackling, intercepting.</p>
+      </div>
+      <div class="pillar">
+        <span class="pillar-num">iii.</span>
+        <h3>Tactical &amp; Decision-Making</h3>
+        <p>2v2, 3v3, 4v4 small-sided games. Movement off the ball. Quick decisions under pressure. Awareness of the rules. Teamwork in a live, unpredictable system.</p>
+      </div>
+      <div class="pillar">
+        <span class="pillar-num">iv.</span>
+        <h3>Safety, Hygiene &amp; Injury Prevention</h3>
+        <p>Phased introduction of footwear and shin-guards. Ground safety, basic injury management, when to seek help. Frank, contextual conversations about menstrual hygiene in sport.</p>
+      </div>
+      <div class="pillar">
+        <span class="pillar-num">v.</span>
+        <h3>Psychosocial &amp; Confidence</h3>
+        <p>Respect, discipline, communication, teamwork. Handling wins and losses with grace. Targeted leadership development for girls in communities that have not yet asked them to lead.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── OUTCOMES ─────────── -->
+<section class="outcomes">
+  <div class="wrap">
+    <div class="section-eyebrow">Anticipated results</div>
+    <h2 class="serif">What a year does. <em>What five do.</em></h2>
+
+    <div class="outcomes-grid">
+      <div class="outcome-col">
+        <h3>Short-term <span>6–18 months</span></h3>
+        <p>Visible in the village within the year</p>
+        <ul>
+          <li>Improved football skills, coordination, and physical fitness in the participating girls</li>
+          <li>Stronger communication, teamwork, discipline, and self-assurance</li>
+          <li>Increased community awareness — and acceptance — of girls playing outdoor sports</li>
+          <li>Better school attendance; fewer adolescent girls dropping out or sitting idle</li>
+          <li>Quick gains in general well-being, hygiene, and injury prevention</li>
+        </ul>
+      </div>
+      <div class="outcome-col">
+        <h3>Long-term <span>2–5+ years</span></h3>
+        <p>The slower, structural shifts</p>
+        <ul>
+          <li>A cohort of confident young tribal women able to articulate community concerns</li>
+          <li>Lasting change in gender attitudes around education, mobility, and public life</li>
+          <li>Higher educational attainment, postponed marriage, greater autonomy in family decisions</li>
+          <li>Pathways for talented girls into scholarships, coaching, and higher-level sport</li>
+          <li>Stronger collective voice — the goal of Uthnau's three-decade work in tribal self-rule</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── BUDGET ─────────── -->
+<section class="budget" id="budget">
+  <div class="wrap">
+    <div class="section-eyebrow">Where the money goes</div>
+    <div class="budget-header">
+      <div>
+        <h2 class="serif">A transparent, <em>line-itemed</em> ask.</h2>
+        <p style="font-size: 17px; color: var(--ink-soft); max-width: 540px;">
+          The full one-year program budget is ₹4,62,550. The first four categories — equipment, coaching, ground preparation, and health — are the non-negotiable basics for year one and total ₹3,50,500.
+        </p>
+      </div>
+      <div class="budget-totals">
+        <div class="label">Total Year 1 Budget</div>
+        <div class="amount">₹ 4,62,550</div>
+        <div class="amount-words">Four lakh sixty-two thousand five hundred fifty rupees only</div>
+        <div class="essentials"><strong>₹ 3,50,500</strong> covers the year-one essentials (equipment, coaching, ground &amp; basic health). Anything beyond this strengthens sustainability and community engagement.</div>
+      </div>
+    </div>
+
+    <table class="budget-table">
+      <thead>
+        <tr><th style="width: 60%;">Category</th><th>Amount</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <span class="cat">1. Sports Equipment</span>
+            <div class="desc">Footballs, cones &amp; bibs, shin guards, footwear, miscellaneous</div>
+          </td>
+          <td>₹ 44,500</td>
+        </tr>
+        <tr>
+          <td>
+            <span class="cat">2. Training &amp; Coaching Personnel</span>
+            <div class="desc">Two local facilitators (12 months) + quarterly visits from a master coach</div>
+          </td>
+          <td>₹ 1,80,000</td>
+        </tr>
+        <tr>
+          <td>
+            <span class="cat">3. Ground Preparation &amp; Facilities</span>
+            <div class="desc">Field clearing &amp; levelling; safe dressing room with toilet and storage</div>
+          </td>
+          <td>₹ 65,000</td>
+        </tr>
+        <tr>
+          <td>
+            <span class="cat">4. Safety, Hygiene &amp; Nutrition</span>
+            <div class="desc">First-aid kits, hygiene supplies, locally-sourced refreshments four to five days a week</div>
+          </td>
+          <td>₹ 61,000</td>
+        </tr>
+        <tr>
+          <td>
+            <span class="cat">5. Psychosocial &amp; Community Engagement</span>
+            <div class="desc">Workshops with parents and elders across four villages; leadership sessions</div>
+          </td>
+          <td>₹ 33,000</td>
+        </tr>
+        <tr>
+          <td>
+            <span class="cat">6. Administrative &amp; Miscellaneous</span>
+            <div class="desc">Travel, equipment transport, communication, reporting, 10% contingency</div>
+          </td>
+          <td>₹ 79,050</td>
+        </tr>
+        <tr style="border-top: 2px solid var(--ink);">
+          <td style="padding-top: 24px;"><span class="cat" style="font-size: 19px;">Total</span></td>
+          <td style="padding-top: 24px; font-size: 22px;">₹ 4,62,550</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ─────────── DONATE ─────────── -->
+<section class="donate" id="donate">
+  <div class="wrap">
+    <div class="section-eyebrow">Contribute</div>
+    <h2 class="serif">Two accounts. <em>One initiative.</em><br>Pick whichever applies to you.</h2>
+    <p class="donate-intro">
+      All contributions go directly to <strong>Mallarpur Uthnau</strong>. Domestic and foreign donations are received in two separate State Bank of India accounts, as required by Indian regulation.
+    </p>
+
+    <div class="bank-grid">
+      <!-- Domestic -->
+      <div class="bank-card">
+        <div class="bank-tag">For donors in India</div>
+        <h3>Domestic Account</h3>
+        <div class="bank-row">
+          <div class="bank-key">Account Name</div>
+          <div class="bank-val">Mallarpur Uthnau</div>
+          <button class="copy-btn" data-copy="Mallarpur Uthnau">Copy</button>
+        </div>
+        <div class="bank-row">
+          <div class="bank-key">Bank</div>
+          <div class="bank-val">State Bank of India, Suri Branch</div>
+          <button class="copy-btn" data-copy="State Bank of India, Suri">Copy</button>
+        </div>
+        <div class="bank-row">
+          <div class="bank-key">Account No.</div>
+          <div class="bank-val">11152797612</div>
+          <button class="copy-btn" data-copy="11152797612">Copy</button>
+        </div>
+        <div class="bank-row">
+          <div class="bank-key">IFSC</div>
+          <div class="bank-val">SBIN0001715</div>
+          <button class="copy-btn" data-copy="SBIN0001715">Copy</button>
+        </div>
+      </div>
+
+      <!-- Foreign -->
+      <div class="bank-card">
+        <div class="bank-tag">For donors outside India</div>
+        <h3>Foreign Contributions</h3>
+        <div class="bank-row">
+          <div class="bank-key">Account Name</div>
+          <div class="bank-val">Mallarpur Uthnau</div>
+          <button class="copy-btn" data-copy="Mallarpur Uthnau">Copy</button>
+        </div>
+        <div class="bank-row">
+          <div class="bank-key">Bank</div>
+          <div class="bank-val">State Bank of India, New Delhi Branch</div>
+          <button class="copy-btn" data-copy="State Bank of India, New Delhi">Copy</button>
+        </div>
+        <div class="bank-row">
+          <div class="bank-key">Account No.</div>
+          <div class="bank-val">40176884999</div>
+          <button class="copy-btn" data-copy="40176884999">Copy</button>
+        </div>
+        <div class="bank-row">
+          <div class="bank-key">IFSC</div>
+          <div class="bank-val">SBIN0000691</div>
+          <button class="copy-btn" data-copy="SBIN0000691">Copy</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="donate-footer">
+      <div class="donate-contact">
+        <h4>Have a question first?</h4>
+        <p>The Uthnau team is small and responsive. Write or call before you transfer if you'd like to discuss the initiative, request reporting, or arrange a visit.</p>
+        <p style="margin-top: 16px;"><a href="mailto:info.mallerpuruthnau@gmail.com">info.mallerpuruthnau@gmail.com</a></p>
+        <p><a href="tel:+919874355335">+91 98743 55335</a> &nbsp;·&nbsp; <a href="tel:+913325923951">+91 33 2592 3951</a></p>
+        <div class="acknowledgement">All donors receive an acknowledgement of receipt for their contribution.</div>
+      </div>
+      <div class="donate-cta">
+        <a href="mailto:info.mallerpuruthnau@gmail.com?subject=Contribution%20to%20Tribal%20Girls%20Football%20Initiative&body=Hello%20Mallarpur%20Uthnau%20team%2C%0A%0AI'd%20like%20to%20contribute%20to%20the%20Tribal%20Girls%20Football%20initiative.%20Could%20you%20share%20any%20additional%20details%20on%20reporting%20and%20acknowledgement%3F%0A%0AThank%20you." class="btn btn-primary">
+          Email to contribute
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <a href="tel:+919874355335" class="btn btn-secondary">Call the team</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── FOOTER ─────────── -->
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-org">
+        <h3>Mallarpur Uthnau</h3>
+        <p>For three decades, working with Santal and Kora communities along the West Bengal–Jharkhand border to reclaim tribal self-rule and amplify the voices that don't usually carry.</p>
+      </div>
+      <div class="footer-col">
+        <h4>The initiative</h4>
+        <a href="#why">Why football</a>
+        <a href="#program">The program</a>
+        <a href="#budget">Budget &amp; transparency</a>
+        <a href="#donate">Contribute</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="mailto:info.mallerpuruthnau@gmail.com">info.mallerpuruthnau@gmail.com</a>
+        <a href="tel:+919874355335">+91 98743 55335</a>
+        <p style="margin-top: 8px;">Birbhum, West Bengal, India</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Mallarpur Uthnau. All contributions acknowledged.</div>
+      <div>Score for Tribal Girls · Gender Justice in Communities</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Copy-to-clipboard for bank fields
+document.querySelectorAll('.copy-btn').forEach(btn => {
+  btn.addEventListener('click', async () => {
+    const text = btn.getAttribute('data-copy');
+    try {
+      await navigator.clipboard.writeText(text);
+      const orig = btn.textContent;
+      btn.textContent = 'Copied';
+      btn.classList.add('copied');
+      setTimeout(() => {
+        btn.textContent = orig;
+        btn.classList.remove('copied');
+      }, 1600);
+    } catch (e) {
+      // Fallback for older browsers
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      btn.textContent = 'Copied';
+      btn.classList.add('copied');
+      setTimeout(() => {
+        btn.textContent = 'Copy';
+        btn.classList.remove('copied');
+      }, 1600);
+    }
+  });
+});
+</script>
+
+</body>
+</html>
